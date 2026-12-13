@@ -1,0 +1,46 @@
+https://abdit.com/images/abdi-teach-logo.png
+</head>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "ABDI TEACH",
+  "url": "https://abdit.com",
+  "description": "Healthcare education platform providing nursing, public health, medical laboratory science, midwifery and exam preparation resources.",
+  "sameAs": [
+    "https://www.youtube.com/@ABDITEACHT"
+  ]
+}
+</script>
+•Title: ABDI TEACH | Nursing, Public Health & Healthcare Education
+•H1: Healthcare Education Resources for Students and Professionals<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "EducationalOrganization",
+      "@id": "https://abdit.com/#organization",
+      "name": "ABDI TEACH",
+      "url": "https://abdit.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://abdit.com/images/abdi-teach-logo.png"
+      },
+      "description": "ABDI TEACH provides educational resources in nursing, public health, medical laboratory science, midwifery, healthcare education, MCQs and exam preparation.",
+      "sameAs": [
+        "https://www.youtube.com/@ABDITEACHT"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://abdit.com/#website",
+      "url": "https://abdit.com",
+      "name": "ABDI TEACH",
+      "publisher": {
+        "@id": "https://abdit.com/#organization"
+      }
+    }
+  ]
+}
+</script>
+<meta name="description" content="ABDI TEACH provides healthcare education resources including nursing, public health, medical laboratory science, midwifery, MCQs, study guides and exam preparation materials.">
